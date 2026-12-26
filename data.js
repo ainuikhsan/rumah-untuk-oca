@@ -169,7 +169,7 @@ window.SITE_CONFIG = {
 
   // Sudut spesial Pio (ganti images/pio.jpg dengan foto Pio asli!)
   pio: {
-    image: "images/pio.jpg",
+    image: "images/pio.jpeg",
     title: "Pesan kecil dari Pio",
     subtitle: "Anak bulu laki-laki kesayangan Kita",
     quotes: [
