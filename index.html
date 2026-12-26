@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rumah Kecil untuk Ocaa</title>
+  <meta
+    name="description"
+    content="Ruang tenang dan hangat dari Aa dan Pio untuk Ocaa. Tempat berhenti sebentar, tarik napas, dan pulang kapan pun dunia terasa melelahkan."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%234d8a86'/%3E%3Cpath d='M32 46s-14-8.4-14-18.2C18 22.8 21.8 19 26.5 19c2.8 0 4.6 1.5 5.5 3.1.9-1.6 2.7-3.1 5.5-3.1C42.2 19 46 22.8 46 27.8 46 37.6 32 46 32 46z' fill='%23f8e8eb'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigasi atas yang ringan & ramah mobile -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Rumah Kecil untuk Ocaa">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Untuk Ocaa</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#napas">Napas</a>
+        <a href="#surat">Surat</a>
+        <a href="#kartu">Buka Saat</a>
+        <a href="#pio">Pio</a>
+        <a href="#galeri">Galeri</a>
+      </nav>
+
+      <button
+        type="button"
+        class="music-btn"
+        id="musicToggle"
+        aria-pressed="false"
+        aria-label="Putar atau hentikan musik latar"
+      >
+        <span class="music-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="music-label" id="musicLabel">Musik</span>
+      </button>
+    </div>
+    <p class="music-hint" id="musicHint" role="status" aria-live="polite" hidden></p>
+  </header>
+
+  <main>
+    <!-- 1. HERO / SAMBUTAN HANGAT -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Dari Aa &amp; Pio, khusus untuk bubub</p>
+          <h1>Kalau hari ini terasa berat, berhenti sebentar di sini ya.</h1>
+          <p class="lead">
+            Nggak ada yang buru-buru di halaman ini, sayang. Kamu sudah berusaha
+            sangat hebat menemani Mama dan tetap memikirkan skripsimu. Di sini,
+            Ocaa boleh tarik napas pelan dan istirahat sejenak.
+          </p>
+          <div class="hero-actions">
+            <a href="#checkin" class="btn btn-primary">Mulai pelan-pelan</a>
+            <a href="#surat" class="btn btn-soft">Baca surat dari Aa</a>
+          </div>
+          <p class="hero-note">
+            Kapan pun kamu butuh tempat berteduh, feel free selalu pulang ke Aa.
+          </p>
+        </div>
+
+        <figure class="hero-media reveal">
+          <div class="arch-frame">
+            <img
+              src="images/hero.jpg"
+              alt="Secangkir teh hangat dan bunga merah muda lembut di atas meja krem"
+              loading="eager"
+            />
+          </div>
+          <figcaption class="hand-note">
+            “Nggak harus selalu kuat setiap hari, bubub.”
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. CHECK-IN PERASAAN HARI INI -->
+    <section class="section section-tinted" id="checkin">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow">Check-in kecil</p>
+          <h2>Bagaimana perasaan Ocaa hari ini?</h2>
+          <p>Pilih yang paling dekat sama rasamu sekarang. Nggak perlu sempurna.</p>
+        </div>
+
+        <div class="mood-list reveal" id="moodList" role="group" aria-label="Pilihan perasaan hari ini"></div>
+
+        <div class="mood-response" id="moodResponse" hidden aria-live="polite">
+          <p class="mood-reply-text" id="moodReplyText"></p>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link"
+            id="moodWaLink"
+          >
+            Ceritain ini ke Aa lewat WhatsApp →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RUANG NAPAS SEBENTAR -->
+    <section class="section" id="napas">
+      <div class="container narrow">
+        <div class="breathing-panel reveal">
+          <div class="breathing-copy">
+            <p class="eyebrow">Ruang tenang 1 menit</p>
+            <h2>Boleh tarik napas pelan sebentar.</h2>
+            <p>
+              Kalau lagi menunggu di rumah sakit atau kepala rasanya penuh banget,
+              ikutin ritme lingkaran di sebelah ini saja: tarik 4 detik, tahan 4
+              detik, hembus pelan 4 detik.
+            </p>
+            <div class="breathing-controls">
+              <button type="button" class="btn btn-primary" id="breathToggle">
+                Mulai bernapas pelan
+              </button>
+              <span class="breath-count" id="breathCycleCount">0 putaran tenang</span>
+            </div>
+          </div>
+
+          <div class="breathing-visual" aria-live="polite">
+            <div class="breath-ring" id="breathRing">
+              <div class="breath-orb" id="breathOrb">
+                <span class="breath-phase" id="breathPhase">Siap</span>
+                <span class="breath-timer" id="breathTimer">4</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SURAT HATI (AMPLOP INTERAKTIF) -->
+    <section class="section section-pink" id="surat">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow">Surat dari Aa</p>
+          <h2>Satu pengingat untuk hari yang panjang</h2>
+          <p>Sentuh amplopnya untuk membuka surat pelan-pelan.</p>
+        </div>
+
+        <div class="envelope-wrap reveal">
+          <button
+            type="button"
+            class="envelope"
+            id="envelopeBtn"
+            aria-expanded="false"
+            aria-controls="letterPaper"
+          >
+            <span class="envelope-flap" aria-hidden="true"></span>
+            <span class="envelope-body" aria-hidden="true"></span>
+            <span class="envelope-seal" aria-hidden="true">Aa</span>
+            <span class="envelope-prompt" id="envelopePrompt">Klik untuk membuka surat</span>
+          </button>
+
+          <article class="letter-paper" id="letterPaper" hidden>
+            <p class="letter-date" id="letterDate"></p>
+            <h3 class="letter-salutation" id="letterSalutation"></h3>
+            <div class="letter-body" id="letterBody"></div>
+            <p class="letter-closing" id="letterClosing"></p>
+            <p class="letter-signature" id="letterSignature"></p>
+            <button type="button" class="btn btn-soft btn-sm" id="closeLetterBtn">
+              Lipat kembali surat
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. KARTU "BUKA SAAT..." -->
+    <section class="section" id="kartu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Kotak kecil untukmu</p>
+          <h2>Buka saat kamu butuh…</h2>
+          <p>Pilih kartu sesuai situasi yang lagi Ocaa rasakan sekarang.</p>
+        </div>
+
+        <div class="cards-grid reveal" id="openWhenGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. CHECKLIST LEMBUT 1% -->
+    <section class="section section-tinted" id="selfcare">
+      <div class="container narrow">
+        <div class="checklist-card reveal">
+          <div class="checklist-head">
+            <p class="eyebrow">Tanpa tekanan</p>
+            <h2>1% hari ini juga sudah cukup.</h2>
+            <p>
+              Ini bukan daftar tugas yang bikin stres. Cuma pengingat kecil biar
+              bubub nggak lupa merawat diri sendiri.
+            </p>
+          </div>
+
+          <ul class="gentle-list" id="gentleList"></ul>
+
+          <div class="checklist-footer">
+            <p class="checklist-progress" id="checklistProgress" aria-live="polite"></p>
+            <button type="button" class="text-btn" id="resetChecklistBtn">
+              Reset hari baru
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SUDUT SPESIAL PIO -->
+    <section class="section" id="pio">
+      <div class="container">
+        <div class="pio-card reveal">
+          <div class="pio-media">
+            <img
+              src="images/pio.jpg"
+              alt="Pio, kucing kesayangan Ocaa dan Aa yang sedang tidur hangat"
+              id="pioImage"
+              loading="eager"
+            />
+          </div>
+
+          <div class="pio-content">
+            <p class="eyebrow">Salam dari si anak bulu</p>
+            <h2 id="pioTitle">Pesan kecil dari Pio</h2>
+            <p class="pio-sub" id="pioSubtitle"></p>
+
+            <blockquote class="pio-quote" id="pioQuote" aria-live="polite"></blockquote>
+
+            <div class="pio-actions">
+              <button type="button" class="btn btn-tosca" id="petPioBtn">
+                Elus Pio 🐾
+              </button>
+              <span class="pio-count" id="pioPetCount"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. GALERI POLAROID -->
+    <section class="section section-cream-alt" id="galeri">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Hal-hal hangat</p>
+          <h2>Momen kecil yang selalu bikin tenang</h2>
+          <p>Klik fotonya untuk melihat lebih dekat beserta catatan kecil dari Aa.</p>
+        </div>
+
+        <div class="polaroid-grid reveal" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. RUMAH UNTUK PULANG (WHATSAPP AA) -->
+    <section class="section section-shelter" id="pulang">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Kapan pun kamu butuh</p>
+          <h2>Kalau dunia lagi capek, pulang ke Aa ya.</h2>
+          <p>
+            Nggak perlu mikir panjang mau ngetik apa. Pilih salah satu tombol di
+            bawah ini, pesannya langsung siap dikirim ke WhatsApp Aa.
+          </p>
+        </div>
+
+        <div class="shelter-grid reveal" id="shelterGrid"></div>
+
+        <div class="shelter-closing reveal">
+          <p class="hand-note big">
+            “Selalu ada ruang buat bubub berteduh di sini.”
+          </p>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+            id="directWaBtn"
+          >
+            Chat Aa langsung
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Dibuat pelan-pelan dengan sayang oleh Aa &amp; Pio, khusus untuk Ocaa.</p>
+      <a href="#top" class="text-link">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal Kartu "Buka Saat" -->
+  <div class="modal" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="cardModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Tutup pesan">×</button>
+      <p class="eyebrow" id="cardModalTag"></p>
+      <h3 id="cardModalTitle"></h3>
+      <div class="modal-body" id="cardModalBody"></div>
+      <div class="modal-actions">
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          id="cardModalWa"
+        >
+          Bilang ke Aa lewat WhatsApp
+        </a>
+        <button type="button" class="btn btn-soft" data-close-modal>Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Foto Polaroid -->
+  <div class="modal" id="photoModal" role="dialog" aria-modal="true" aria-labelledby="photoModalCaption" hidden>
+    <div class="modal-backdrop" data-close-photo></div>
+    <div class="modal-panel photo-modal-panel">
+      <button type="button" class="modal-close" data-close-photo aria-label="Tutup foto">×</button>
+      <img src="" alt="" id="photoModalImg" />
+      <p class="photo-modal-caption" id="photoModalCaption"></p>
+      <p class="hand-note" id="photoModalNote"></p>
+    </div>
+  </div>
+
+  <!-- Audio lokal & container YouTube (disembunyikan, aktif hanya saat tombol Musik ditekan) -->
+  <audio id="bgAudio" loop preload="none"></audio>
+  <div id="ytContainer" class="sr-only" aria-hidden="true"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
