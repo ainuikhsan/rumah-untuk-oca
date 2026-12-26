@@ -26,7 +26,7 @@ window.SITE_CONFIG = {
   music: {
     title: "Lagu lembut untuk Ocaa",
     artist: "Diputar pelan-pelan",
-    youtubeId: "",
+    youtubeId: "v0165RqKS20",
     audioFile: ""
   },
 
