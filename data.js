@@ -174,10 +174,10 @@ window.SITE_CONFIG = {
     subtitle: "Anak bulu laki-laki kesayangan Kita",
     quotes: [
       "“Meow~ mami jangan lupa makan dan istirahat ya. Pio masih mau lebih lama bareng Mami sama Papi.”",
-      "“Kalau hari ini terasa berat banget, bayangin Pio lagi tiduran hangat di dekat kamu.”",
-      "“Nggak usah buru-buru, Sayangg. Kucing aja sering tidur siang, masa ayang nggak boleh istirahat?”",
-      "“Pio pasti bangga banget punya Mami sebaik Bubub. Semangat pelan-pelan ya!”",
-      "“Purrr... peluk hangat dari Pio & Aa buat Mami”"
+      "“Kalau hari ini terasa berat banget, bayangin Pio lagi tiduran diatas perut mamii.”",
+      "“Mami nggak usah buru-buru. Pio aja sering tidur siang, masa Mami nggak boleh istirahat?”",
+      "“Pio bangga banget punya Mami dan Papi sebaik Mami Papi Pioo. Semangat Mami/Papi!”",
+      "“Purrr... peluk hangat dari Pio & Papi buat Mami (soalnya yang buat ini kan Papi)”"
     ]
   },
 
