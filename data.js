@@ -37,7 +37,7 @@ window.SITE_CONFIG = {
       label: "Capek banget",
       emoji: "😮‍💨",
       reply:
-        "Peluk jauh dari Aa, bubub. Badan sama pikiran kamu sudah kerja keras banget belakangan ini. Hari ini nggak perlu jadi yang paling kuat—cukup bernapas, minum air, dan sandarkan sebentar semuanya ke Aa.",
+        "Peluk jauh dari Aa. Badan sama pikiran kamu sudah kerja keras banget belakangan ini. Hari ini nggak perlu jadi yang paling kuat—cukup bernapas, minum air, dan sandarkan sebentar semuanya ke Aa. Terus kita lanjut jajan lagi🍟",
       waText: "Aa, Ocaa lagi capek banget hari ini..."
     },
     {
@@ -45,32 +45,32 @@ window.SITE_CONFIG = {
       label: "Cemas",
       emoji: "🤍",
       reply:
-        "Wajar banget kalau hati bubub sering deg-degan dan takut. Kamu nggak harus pura-pura tenang terus. Kalau pikiran lagi ramai, coba tarik napas pelan di bawah sebentar, atau langsung cerita ke Aa ya.",
-      waText: "Aa, pikiran Ocaa lagi cemas nih, boleh temenin sebentar?"
+        "Wajar banget kalau bubub's heart sering deg-degan dan takut. Kamu nggak harus pura-pura tenang terus. Kalau pikiran lagi ramai, coba tarik napas pelan, hembuskan, atau kentutkan dan langsung lanjut cerita ke Aa ya.",
+      waText: "Aa, oca lagi kena anxiety nich, boleh temenin sebentar?"
     },
     {
       id: "kosong",
       label: "Kosong / bingung",
       emoji: "🫧",
       reply:
-        "Kadang saking banyaknya hal yang harus dipikirin—Mama, rumah sakit, skripsi—kepala rasanya penuh sampai malah jadi kosong. Nggak apa-apa, bubub. Kamu nggak harus punya semua jawabannya hari ini.",
-      waText: "Aa, Ocaa lagi ngerasa kosong aja, boleh ditemenin diam atau ngobrol?"
+        "Kadang saking banyaknya hal yang harus dipikirin, mulai dari Mamah, keluarga, Pio, Aa, skripsi, sampe besok jajan apa, kepala rasanya penuh sampai malah jadi kosong. Aman aja Bub, it's totally fine dan normal. Yang ga normal klo ga ada pikiran aokwokwok",
+      waText: "Aa, Ocaa lagi ngerasa kosong aja, boleh disi fulltank ga?"
     },
     {
       id: "kangen",
       label: "Kangen",
       emoji: "🌷",
       reply:
-        "Aa dan Pio juga kangen banget sama Ocaa. Kalau lagi butuh rumah untuk sekadar berteduh dan dengar suara yang bikin tenang, feel free langsung pulang ke Aa sekarang juga.",
-      waText: "Aa, bubub kangen..."
+        "Omakkk, I juga kangen itu mahh, asa hayang panggih unggal poe unggal jam, detik, waktu, secon, mili second, mikrodetik, nanodetik, detik.com, detik detik prokmalasi, sampe detik detik prabowo lengser dari jabatan presiden... ehe",
+      waText: "Aa, kangennnnnn..."
     },
     {
       id: "lumayan",
       label: "Lumayan tenang",
       emoji: "🌿",
       reply:
-        "Alhamdulillah, Aa ikut lega bacanya. Semoga ketenangan kecil hari ini nular ke Mama juga, ya. Simpan energi baiknya buat dirimu sendiri juga, sayang.",
-      waText: "Aa, hari ini Ocaa lumayan tenang alhamdulillah."
+        " Al-ḥamdu lillāhi rabbil-'ālamīn, ḥamdan yuwāfī ni'amahu wa yukāfi'u mazīdah, yā rabbanā lakal-ḥamdu kamā yanbaghī lijalāli wajhikal-karīmi wa 'aẓīmi sulṭānik. AAMIIINNNN",
+      waText: "Aa, TODAY I'M SO GOOD LAAAA"
     }
   ],
 
@@ -80,12 +80,12 @@ window.SITE_CONFIG = {
     date: "Selalu ada untukmu",
     paragraphs: [
       "Sayang, Aa bikin halaman kecil ini bukan buat nyuruh kamu selalu tegar atau selalu tersenyum. Aa cuma mau kamu punya satu sudut yang tenang—tempat kamu bisa berhenti sebentar kalau hari terasa terlalu berat.",
-      "Aa lihat sendiri gimana hebatnya kamu sekarang. Di saat teman-teman seumuran mungkin cuma mikirin revisi dan dosen pembimbing, kamu juga lagi menemani Mama berjuang, bolak-balik rumah sakit, sambil tetap berusaha menjaga kuliahmu jalan. Itu nggak mudah sama sekali, bubub.",
+      "Aa lihat sendiri gimana hebatnya kamu sekarang. Di saat teman-teman angkatan kamu mungkin cuma mikirin revisi dan dosen pembimbing, kamu juga nemenin Mamah berjuang, bolak-balik rumah sakit, sambil tetap berusaha menjaga progres skripsimu jalan. Itu gokil si, kerennn",
       "Kalau ada hari di mana kamu merasa nggak produktif, skripsi nggak tersentuh sama sekali, atau kamu cuma pengin nangis dan tidur seharian—itu bukan berarti kamu gagal. Kamu sedang melakukan hal yang paling tulus: menemani orang yang paling kamu cintai.",
-      "Jadi kapan pun kamu butuh aku, langsung bilang ya, sayang. Bakal selalu Aa usahain ada. Kalau kamu merasa butuh rumah lain untuk sekadar berteduh atau istirahat dari lelahnya dunia, feel free pulang ke Aa—tanpa syarat, tanpa harus kelihatan kuat."
+      "Jadi kapan pun kamu butuh Aa, langsung bilang ya, sayang. Bakal selalu Aa usahain ada. Kalau kamu merasa butuh rumah lain untuk sekadar berteduh atau istirahat dari lelahnya dunia, feel free pulang ke Aa—tanpa syarat, tanpa harus kelihatan kuat. (tapi klo mau bawa jajan sekalian boleh bangett)"
     ],
     closing: "Aa bangga banget sama kamu, setiap hari.",
-    signature: "Dari rumah kecilmu, Aa (dan Pio yang selalu ikut nyemangatin)."
+    signature: "Dari kembaran Dr Doom, Aa (dan Pio yang selalu ikut nyemangatin)."
   },
 
   // Kartu "Buka Saat Kamu Butuh..."
@@ -95,9 +95,9 @@ window.SITE_CONFIG = {
       title: "Saat badan dan kepalamu capek banget",
       preview: "Klik kalau rasanya sudah pengin rebahan saja.",
       body: [
-        "Bubub, coba lepasin dulu bahunya, turunin pelan-pelan, dan lemasin rahangnya. Sering kali kita nggak sadar sudah tegang berjam-jam.",
-        "Kalau lagi di rumah sakit atau di kamar, tutup mata sebentar 5 menit saja. Nggak ada satu pun tugas atau dunia yang bakal runtuh cuma karena Ocaa istirahat sebentar.",
-        "Nanti kalau sudah agak lega, kabari Aa ya—mau cuma ditemenin diam di telepon juga Aa siap."
+        "Bubub, coba lemasin dulu bahunya, turunin pelan-pelan, dan lemasin rahangnya. Sering kali kita nggak sadar sudah tegang berjam-jam. chill layaknya kampus kamu (un-chill)",
+        "Kalau lagi di rumah sakit atau di kamar, tutup mata sebentar 5 menit saja. Nggak ada satu pun tugas atau dunia yang bakal runtuh cuma karena kamu istirahat sebentar. Prabowo aja banyak bengong nya di G20 kemarin masih aman dunia",
+        "Nanti kalau sudah agak lega, kabarin Aa yaaa, mau cuma ditemenin diam di telepon juga Aa siap. ntar aa dengerin temenin sambil main Genshin ehe"
       ],
       waText: "Aa, badan sama kepala Ocaa capek banget..."
     },
@@ -107,10 +107,10 @@ window.SITE_CONFIG = {
       preview: "Klik waktu hati lagi terasa berat dan khawatir.",
       body: [
         "Aa tahu rasa takut itu bisa datang tiba-tiba, bahkan di tengah hal kecil. Nggak apa-apa kalau kamu merasa khawatir, sedih, atau kewalahan.",
-        "Kita doain sama-sama supaya Mama selalu dikasih kekuatan, rasa sakitnya diringankan, dan setiap langkah pengobatannya dilancarkan.",
-        "Kamu nggak harus nanggung semua rasa takut ini sendirian, sayang. Ceritain semua ke Aa, nggak perlu disaring."
+        "Kita doain sama-sama supaya Mamah selalu dikasih kekuatan, rasa sakitnya diringankan, dan setiap langkah pengobatannya dilancarkan.",
+        "Kamu nggak harus nanggung semua rasa takut ini sendirian, sayang. Ceritain semua ke Aa, nggak perlu disaring. (INI GW BINGUNG BIKIN ISINYA JADI FULL AI, HAMPURA YAGESYA)"
       ],
-      waText: "Aa, Ocaa lagi kepikiran dan khawatir banget soal Mama..."
+      waText: "Aa, Ocaa lagi kepikiran dan khawatir banget soal Mamah..."
     },
     {
       tag: "Soal skripsi",
@@ -118,30 +118,30 @@ window.SITE_CONFIG = {
       preview: "Klik kalau lagi ngerasa ketinggalan atau stres akademik.",
       body: [
         "Satu hal yang perlu bubub ingat: setiap orang punya ritmenya masing-masing, dan kondisi yang lagi kamu jalani sekarang jauh di luar batas normal mahasiswa biasa.",
-        "Buka laptop cuma 10 menit atau baca 1 paragraf jurnal saja hari ini? Itu sudah luar biasa. Belum sempat nyentuh skripsi sama sekali hari ini? Tetap nggak apa-apa.",
-        "Kalau nanti butuh teman buat nemenin ngetik, cari referensi, atau sekadar bantu mikir, bilang Aa aja ya."
+        "Buka laptop cuma 10 menit atau baca 1 paragraf jurnal saja hari ini? Itu amazing, beautifulll. Belum sempat nyentuh skripsi sama sekali hari ini? Tetap nggak apa-apa.",
+        "Kalau nanti butuh teman buat nemenin ngetik, cari referensi, atau sekadar bantu mikir, I am always ready beibehh."
       ],
-      waText: "Aa, Ocaa lagi stres sama skripsi nih, boleh ditemenin?"
+      waText: "Aa, malas skripsian, gas Mabar ML kuyy"
     },
     {
       tag: "Perasaan sendiri",
       title: "Saat kamu merasa harus kuat di depan semua orang",
       preview: "Klik kalau kamu butuh tempat aman buat nggak kuat dulu.",
       body: [
-        "Di depan Mama dan keluarga mungkin kamu sering berusaha kelihatan tenang biar mereka nggak makin khawatir. Aa tahu betapa capeknya menyimpan semuanya di dalam.",
-        "Di depan Aa, kamu nggak perlu pakai topeng kuat. Boleh mengeluh, boleh nangis, boleh ngomong nggak teratur, boleh cuma bilang 'Aa aku capek'.",
-        "Rumah ini selalu terbuka buat semua versi Ocaa."
+        "Di depan Mamah dan keluarga mungkin kamu sering berusaha kelihatan tenang biar mereka nggak makin khawatir. Aa tahu betapa capeknya menyimpan semuanya di dalam.",
+        "Di depan Aa, kamu nggak perlu pakai topeng kuat. Boleh mengeluh, boleh nangis, boleh ngomong nggak teratur, boleh cuma bilang 'Aa aku capek'. Nangis aja nangis,",
+        "Pokoknya rumah dalam bentuk manusia gempal dengan berat hampir cepe ini akan selalu ada untuk Ocaa tersayang. (beres nangis kita lanjut jajan lagi)"
       ],
-      waText: "Aa, Ocaa pengin cerita dan nggak mau pura-pura kuat dulu..."
+      waText: "Aa, hayang lewehhhh, tapi bari ngadahar seblakk"
     },
     {
       tag: "Pengingat kecil",
       title: "Saat kamu lupa betapa berharganya dirimu",
       preview: "Klik buat pengingat lembut dari Aa.",
       body: [
-        "Terima kasih sudah jadi anak yang begitu sabar dan sayang sama Mama. Terima kasih sudah tetap bertahan sejauh ini.",
-        "Hal-hal kecil yang kamu lakuin—nyiapin kebutuhan Mama, nunggu di ruang RS, tetap nyapa Aa dan Pio—itu semua bukti betapa besarnya hatimu.",
-        "Aa bersyukur banget bisa kenal, sayang, dan jalan bareng kamu, bubub."
+        "Terima kasih sudah jadi anak yang begitu sabar dan sayang sama Mamah. Terima kasih sudah tetap bertahan sejauh ini.",
+        "Hal-hal kecil yang kamu lakuin kaya nyiapin kebutuhan Mama, nunggu di ruang RS, tetap nyapa Aa dan ngurus our son Pio itu semua bukti betapa besarnya hatimu.",
+        "Aa bersyukur banget bisa kenal, sayang, dan jalan bareng kamu, my bebeb bububbbb."
       ],
       waText: "Aa, makasih ya udah bikin halaman ini buat Ocaa 🤍"
     },
@@ -150,11 +150,11 @@ window.SITE_CONFIG = {
       title: "Saat butuh senyum sedikit aja",
       preview: "Klik kalau lagi butuh energi hangat yang ringan.",
       body: [
-        "Bayangin Pio lagi gelundung di sebelah kaki bubub sambil kedip pelan-pelan dan minta dielus kepalanya.",
-        "Kalau kata Pio: 'Meow (terjemahan: Bubub jangan lupa makan, nanti Pio nggak punya teman main kalau bubub kecapekan!).'",
+        "Bayangin Pio lagi gelundung di sebelah kaki Maminya sambil kedip pelan-pelan dan minta dielus kepalanya.",
+        "Kalau kata Pio: 'Meow (terjemahan: Mami jangan lupa makan, nanti Pio nggak punya teman main kalau Mami kecapekan!).'",
         "Tarik napas, senyum tipis aja cukup. Habis ini minum air putih dulu ya, sayang."
       ],
-      waText: "Aa, Ocaa kangen Pio sama kangen Aa!"
+      waText: "Aa, parab pio beakkk!"
     }
   ],
 
@@ -171,13 +171,13 @@ window.SITE_CONFIG = {
   pio: {
     image: "images/pio.jpg",
     title: "Pesan kecil dari Pio",
-    subtitle: "Anak bulu laki-laki kesayangan Ocaa & Aa",
+    subtitle: "Anak bulu laki-laki kesayangan Kita",
     quotes: [
-      "“Meow~ bubub jangan lupa makan dan istirahat ya. Pio jaga rumah bareng Aa di sini.”",
-      "“Kalau hari ini terasa berat banget, bayangin Pio lagi tiduran hangat di dekat bubub.”",
-      "“Nggak usah buru-buru, bubub. Kucing aja sering tidur siang, masa bubub nggak boleh istirahat?”",
-      "“Pio bangga banget punya Mama sebaik bubub. Semangat pelan-pelan ya!”",
-      "“Purrr... peluk hangat dari Pio & Aa buat Ocaa dan Mama.”"
+      "“Meow~ mami jangan lupa makan dan istirahat ya. Pio masih mau lebih lama bareng Mami sama Papi.”",
+      "“Kalau hari ini terasa berat banget, bayangin Pio lagi tiduran hangat di dekat kamu.”",
+      "“Nggak usah buru-buru, Sayangg. Kucing aja sering tidur siang, masa ayang nggak boleh istirahat?”",
+      "“Pio pasti bangga banget punya Mami sebaik Bubub. Semangat pelan-pelan ya!”",
+      "“Purrr... peluk hangat dari Pio & Aa buat Mami”"
     ]
   },
 
