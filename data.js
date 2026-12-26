@@ -184,32 +184,32 @@ window.SITE_CONFIG = {
   // Galeri Polaroid (lebih dari 5 foto: ganti file di folder images/ sesuai nama file)
   gallery: [
     {
-      image: "images/foto-1.jpg",
+      image: "images/gambar-1.jpg",
       caption: "Momen santai berdua yang selalu bikin kangen",
-      note: "Nanti kita ngopi santai lagi ya, bubub."
+      note: "Nanti kita ngopken sambil livestream lagi ygy"
     },
     {
-      image: "images/foto-2.jpg",
-      caption: "Apa pun yang dijalani, pegangan bareng terus",
-      note: "Ocaa nggak pernah jalan sendirian."
+      image: "images/gambar-2.jpg",
+      caption: "Jajan, jalan, healing, hilang",
+      note: "Ayo pergi ke belahan bumi yang seru lainnya"
     },
     {
-      image: "images/foto-3.jpg",
+      image: "images/gambar-3.jpg",
       caption: "Hal-hal lembut yang mengingatkan Aa ke kamu",
-      note: "Semoga hari Ocaa selalu punya warna hangat."
+      note: "AOKWOKWOKWOK"
     },
     {
-      image: "images/foto-4.jpg",
+      image: "images/gambar-4.jpg",
       caption: "Pelan-pelan aja, satu halaman setiap waktu",
       note: "1% hari ini juga sudah sangat berarti."
     },
     {
-      image: "images/foto-5.jpg",
+      image: "images/gambar-5.jpg",
       caption: "Setiap hari yang berat tetap punya sore yang tenang",
       note: "Semoga hati Ocaa dan Mama selalu dilindungi."
     },
     {
-      image: "images/foto-6.jpg",
+      image: "images/gambar-6.jpg",
       caption: "Kalau di luar lagi hujan dan melelahkan",
       note: "Feel free selalu berteduh dan pulang ke Aa."
     }
